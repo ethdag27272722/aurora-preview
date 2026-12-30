@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<title>Aurora Films preview by Ethan Graeber</title>
+<meta name="claude:search" content="Website design preview for Aurora Films, a film studio in Lititz, Pennsylvania, made by Ethan Graeber. Not the official site. A 3D road case opens on a tiny concert, then a strip of film weaves through giant letters. Black and yellow scrolling site with a green screen picker.">
+<meta name="description" content="A film studio in Rock Lititz with its own soundstage, green screen wall and edit suites.">
+<link rel="preload" href="fonts/outfit-var.woff2" as="font" type="font/woff2" crossorigin>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<link rel="modulepreload" href="lib/three.module.min.js"><link rel="modulepreload" href="lib/three.core.min.js"><link rel="modulepreload" href="scene.js">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#contact">Skip to contact</a>
+<header class="nav"><a class="logo" href="#top" aria-label="Aurora Films, back to top"><b>AURORA</b>FILMS<small>Preview by Ethan Graeber</small></a>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#studio">Studio</a><a class="tel" href="tel:+17173517145">717-351-7145</a></nav></header>
+
+<div class="burst" aria-hidden="true"></div>
+<canvas id="gl" role="img" aria-label="A black road case with the name Aurora on it. It opens to show a tiny concert, then a strip of film runs out and weaves through the letters of the name"></canvas>
+<div class="reel" aria-hidden="true"><video id="concert" muted loop playsinline preload="none" data-src="v/concert.mp4" poster="v/concert.jpg"></video><video id="ads" muted loop playsinline preload="none" data-src="v/ads.mp4" poster="v/ads.jpg"></video><video id="film" muted loop playsinline preload="none" data-src="v/film.mp4" poster="v/film.jpg"></video><video id="snow" muted loop playsinline preload="none" data-src="v/snow.mp4" poster="v/snow.jpg"></video></div>
+<main id="top">
+<section class="show">
+  <i id="work" class="mark"></i>
+  <div class="stage">
+    <h1 class="sr">Aurora Films</h1>
+    <p class="first big">Lights, cameras, <br>Lititz</p>
+    <button class="hint" type="button" aria-label="Open or shut the case"></button>
+    <div class="say"><h2 class="big">Concerts</h2><p>August Burns Red, streamed live with real fire</p></div>
+    <div class="say"><h2 class="big">Ads</h2><p>Clients include Pepsi, BMW, Samsung and Turkey Hill</p></div>
+    <div class="say"><h2 class="big">Films</h2><p>Another Harvest Moon, Buchanan&rsquo;s America and The Water of Life</p></div>
+    <div class="say"><h2 class="big">From the air</h2><p>Drones, for when a crane can&rsquo;t get there</p></div>
+  </div>
+</section>
+
+<section class="story"><h2 class="big">A heart <br>doctor <br>and writer</h2><p>Dr. John Slovak started Aurora with Brad Kenyon in 2001. Their first job was a heart health video</p></section>
+
+<section class="studio" id="studio">
+  <div class="stage">
+    <div class="back on"><video muted loop playsinline preload="none" data-src="v/train.mp4" poster="v/train.jpg" aria-hidden="true"></video></div>
+    <div class="back"><video class="band" muted loop playsinline preload="none" data-src="v/band.mp4" poster="v/band.jpg" aria-hidden="true"></video></div>
+    <div class="back"><video muted loop playsinline preload="none" data-src="v/concert.mp4" poster="v/concert.jpg" aria-hidden="true"></video></div>
+    <div class="back"><video muted loop playsinline preload="none" data-src="v/snow.mp4" poster="v/snow.jpg" aria-hidden="true"></video></div>
+    <div class="door"><h2 class="big">Be <br>anywhere</h2>
+      <div><p>Pick what goes on our green screen</p><div class="pick" role="group" aria-label="Change what is on the green screen"><button type="button">Railroad</button><button type="button">Space</button><button type="button">Stage</button><button type="button">Snow</button></div></div>
+      <dl><div><dt>Green screen width</dt><dd data-n="25">25 ft</dd></div><div><dt>Ceiling height</dt><dd data-n="24">24 ft</dd></div></dl></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <img class="house" src="v/building.jpg" alt="The black Aurora Films building with its yellow entrance" loading="lazy">
+  <h2 class="big">What are <br>you making?</h2>
+  <div class="row"><div class="go"><a class="btn" href="tel:+17173517145">Call 717-351-7145</a><a class="btn" href="mailto:info@aurorafilms.com">info@aurorafilms.com</a></div>
+  <a class="map" href="https://maps.google.com/?q=Aurora+Films+501+Rock+Lititz+Blvd+Lititz+PA+17543" aria-label="Map to Aurora Films, opens directions"><img src="v/map.jpg" alt="" loading="lazy"><i></i><small>Map data from OpenStreetMap</small></a></div>
+  <p class="big addr">501 Rock Lititz Blvd</p>
+  <p class="where">Suite 102, Lititz, PA 17543 <a href="https://maps.google.com/?q=Aurora+Films+501+Rock+Lititz+Blvd+Lititz+PA+17543">Get directions</a></p>
+</section>
+
+<footer class="end">
+  <div class="stage">
+    <p class="big wrap">That&rsquo;s <br>a wrap</p>
+    <p class="foot"><a href="https://www.instagram.com/aurorafilmsstudio/">Instagram</a><a href="mailto:info@aurorafilms.com">Email</a><span>Made by Ethan Graeber</span></p>
+  </div>
+</footer>
+</main>
+<div class="book"><a class="btn y" href="#contact">Talk to us</a><a class="btn call" href="tel:+17173517145">Call</a></div>
+<script src="lenis.min.js"></script><script type="module" src="site.js"></script>
+</body>
+</html>
